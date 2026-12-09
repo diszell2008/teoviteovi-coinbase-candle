@@ -1,0 +1,5 @@
+Title
+TeoViTeoVi — Coinbase BTC/USD Candle Integration for GenLayer
+
+Description
+I built a GenLayer Intelligent Contract that imports historical one-minute BTC/USD candle closes from the public Coinbase Exchange API. It selects the requested minute, converts the close to integer USD cents, and uses GenLayer's strict equality pattern for validator agreement. A live HTTPS test in a local contract harness imported and read back 4,743,035 cents for 2026-12-08 00:00 UTC. All seven local tests passed. The repo includes the contract, reproducible tests, captured API response, and Studio instructions. Studio deployment and distributed consensus were outside the verified test scope.
